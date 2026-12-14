@@ -793,7 +793,7 @@ $ python -m unittest discover -s python -p "test_*.py" -v
   <div class="kicker">PERSONAL FINANCE • FULL-STACK ANALYTICS &amp; BUDGET INTELLIGENCE PROJECT</div>
   <h1 class="hero-title">Personal Expense Tracker &amp; Budget Dashboard</h1>
   <p class="hero-sub">Python Data Cleaning Pipeline • Dual-Mode Oracle SQL &amp; Zero-Setup SQLite Engine • Express REST API • React 18 &amp; Recharts Dashboard • Budget Intelligence, Smart Alerts &amp; Goals</p>
-  <p class="author">Prepared by <b>Ayush Sharma</b> • Roll No. <b>2500320100379</b> • Workspace: <code>Personal_Expense_Tracker/</code></p>
+  <p class="author">Prepared by <b>Ayush Sharma</b> • Roll No. <b>2500320100379</b> • GitHub: <a href="https://github.com/Ayush14122005/Personal-Expense-Tracker" style="color:{BLUE};text-decoration:underline;font-weight:600;">github.com/Ayush14122005/Personal-Expense-Tracker</a></p>
 
   <div class="kpi-row">
     <div class="kpi-card">
@@ -1054,7 +1054,7 @@ npm start                       # Launches Backend (:5000) + Frontend (:3000) to
 
 # 4. GitHub Publication Commands (local branch main ready):
 git status
-git remote add origin https://github.com/<your-username>/Personal_Expense_Tracker.git
+git remote add origin https://github.com/Ayush14122005/Personal-Expense-Tracker.git
 git push -u origin main""")}
 
   <h3>9.3 3-Minute Academic / Jury Demo Script</h3>
@@ -1070,6 +1070,16 @@ git push -u origin main""")}
 
   <h3>9.4 Conclusion &amp; Future Scope</h3>
   <p><b>Personal Expense Tracker &amp; Budget Dashboard</b> delivers an end-to-end financial management platform combining verified Python CSV cleaning, an 11-table normalized Oracle SQL schema with zero-setup built-in SQLite execution, a hardened Express API, and a responsive 18-module React + Recharts frontend. Planned future enhancements include live Power BI <code>.pbix</code> DirectQuery dashboards, SMTP/web-push alert delivery, automated recurring multi-currency FX rates, and cloud deployment on Render + Vercel + Oracle Autonomous Database.</p>
+
+  <h3>9.5 Project GitHub Repository</h3>
+  <p>Complete source code, React frontend, Express API, Oracle SQL scripts, Python pipeline, and automated test suite are hosted at:</p>
+  <div style="background:#f8fafc;border:1px solid #cbd5e1;border-left:5px solid {NAVY};border-radius:5px;padding:14px 18px;margin-top:8px;">
+    <div style="font-size:8pt;font-weight:700;letter-spacing:0.06em;color:{MUTED};text-transform:uppercase;margin-bottom:8px;">GITHUB LINK (click to open)</div>
+    <div style="margin-bottom:12px;">
+      <a href="https://github.com/Ayush14122005/Personal-Expense-Tracker" style="font-size:13.5pt;font-weight:800;color:{NAVY};text-decoration:underline;">https://github.com/Ayush14122005/Personal-Expense-Tracker</a>
+    </div>
+    <a href="https://github.com/Ayush14122005/Personal-Expense-Tracker" style="display:inline-block;background:{NAVY};color:#ffffff;font-weight:700;font-size:9pt;padding:7px 16px;border-radius:3px;text-decoration:none;">Open on GitHub</a>
+  </div>
 
 </body>
 </html>"""
