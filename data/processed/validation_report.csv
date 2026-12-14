@@ -1,0 +1,15 @@
+metric,value,details
+raw_header_columns,11,"Date, Account, Category, Subcategory, Note, INR, Income/Expense, Note, Amount, Currency, Account"
+duplicate_header_names,2,"{'Account': 2, 'Note': 2}"
+total_raw_rows,277,Input CSV data rows
+valid_cleaned_rows,277,"Rows passing date, amount, and type validation"
+dropped_invalid_rows,0,Rows dropped due to invalid critical fields
+invalid_dates,0,Unparseable transaction dates
+invalid_amounts,0,Non-numeric or non-positive amounts
+invalid_inr_equivalents,0,Non-numeric or non-positive INR equivalents
+invalid_transaction_types,0,Types outside INCOME / EXPENSE
+missing_subcategory_imputed,277,Imputed as 'General'
+missing_primary_note_imputed,4,Generated fallback description from category/type
+secondary_note_populated,0,Rows with non-empty duplicate Note column
+currencies_detected,2,"Distribution: {'INR': 276, 'USD': 1}. Policy: preserve original currency & keep dataset INR column separately."
+potential_duplicate_rows_flagged,0,Flagged via is_potential_duplicate=True for review

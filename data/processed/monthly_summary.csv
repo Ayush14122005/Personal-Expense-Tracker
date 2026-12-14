@@ -1,0 +1,7 @@
+year_month,currency,monthly_income,monthly_expenses,monthly_income_inr_equiv,monthly_expenses_inr_equiv,income_transactions,expense_transactions,total_transactions,net_savings,net_savings_inr_equiv
+2021-11,INR,4003.0,3620.4,4003.0,3620.4,3,32,35,382.6,382.6
+2021-12,INR,12310.0,15213.72,12310.0,15213.72,12,76,88,-2903.72,-2903.72
+2021-12,USD,0.0,15.0,0.0,1120.72,0,1,1,-15.0,-1120.72
+2022-01,INR,19641.0,20679.51,19641.0,20679.51,23,69,92,-1038.51,-1038.51
+2022-02,INR,18200.0,17864.65,18200.0,17864.65,6,48,54,335.35,335.35
+2022-03,INR,600.0,525.0,600.0,525.0,2,5,7,75.0,75.0

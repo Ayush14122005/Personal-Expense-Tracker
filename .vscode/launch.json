@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Backend API (Node.js)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/backend/server.js",
+      "cwd": "${workspaceFolder}/backend",
+      "restart": true,
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Launch Frontend in Edge (localhost:3000)",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/frontend/src",
+      "preLaunchTask": "Start Frontend App (Port 3000)"
+    },
+    {
+      "name": "Launch Frontend in Chrome (localhost:3000)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/frontend/src",
+      "preLaunchTask": "Start Frontend App (Port 3000)"
+    },
+    {
+      "name": "Debug Python Data Cleaning",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/data_cleaning.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Python Expense Analysis",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/python/expense_analysis.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Full Stack (Backend + Frontend in Edge)",
+      "configurations": [
+        "Debug Backend API (Node.js)",
+        "Launch Frontend in Edge (localhost:3000)"
+      ],
+      "stopAll": true
+    },
+    {
+      "name": "Full Stack (Backend + Frontend in Chrome)",
+      "configurations": [
+        "Debug Backend API (Node.js)",
+        "Launch Frontend in Chrome (localhost:3000)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

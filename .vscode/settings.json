@@ -1,0 +1,12 @@
+{
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "python.testing.unittestEnabled": true,
+  "python.testing.unittestArgs": [
+    "-v",
+    "-s",
+    "./python",
+    "-p",
+    "test_*.py"
+  ]
+}
